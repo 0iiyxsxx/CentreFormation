@@ -1,0 +1,101 @@
+/* ============================================================================
+   CentreFormation Online - design tokens
+   Dark "database IDE" identity: deep indigo-navy surfaces, one signal blue,
+   JetBrains Mono for anything that is literally code/data, Inter for UI prose.
+   ============================================================================ */
+
+:root {
+  /* ---- Surfaces (indigo-navy, not pure black) ---- */
+  --bg-canvas:      #0b0f1a;
+  --bg-base:        #0e1424;
+  --bg-panel:       #141b2e;
+  --bg-panel-raised:#192338;
+  --bg-sunken:      #0a0e18;
+  --bg-hover:       #1d2740;
+  --bg-selected:    #202c49;
+
+  --border-subtle:  #202a42;
+  --border-default: #2a3650;
+  --border-strong:  #3a4968;
+
+  /* ---- Text ---- */
+  --text-primary:   #e9eef9;
+  --text-secondary: #aab6cf;
+  --text-tertiary:  #6f7d9c;
+  --text-on-accent: #061126;
+
+  /* ---- Signal blue (the one accent) ---- */
+  --accent-50:  #eaf2ff;
+  --accent-200: #a9c7ff;
+  --accent-400: #5f93ff;
+  --accent-500: #3e78f6;
+  --accent-600: #2c60da;
+  --accent-700: #1f49ab;
+  --accent-glow: rgba(62, 120, 246, 0.35);
+
+  /* ---- Semantic (used sparingly, for state only) ---- */
+  --success-400: #38caa6;
+  --success-600: #1f9c7d;
+  --warning-400: #e8b34c;
+  --warning-600: #c48c2c;
+  --danger-400:  #ef6a6a;
+  --danger-600:  #c94444;
+
+  /* ---- Typography ---- */
+  --font-ui:   'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --fs-2xs: 0.6875rem;
+  --fs-xs:  0.75rem;
+  --fs-sm:  0.8125rem;
+  --fs-md:  0.9375rem;
+  --fs-lg:  1.125rem;
+  --fs-xl:  1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.25rem;
+
+  --lh-tight: 1.25;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.7;
+
+  /* ---- Spacing scale ---- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+
+  /* ---- Radius / elevation ---- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.35);
+  --shadow-md: 0 6px 20px rgba(0,0,0,0.35);
+  --shadow-lg: 0 16px 48px rgba(0,0,0,0.45);
+  --shadow-ring: 0 0 0 3px var(--accent-glow);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 120ms;
+  --dur-med: 220ms;
+  --dur-slow: 420ms;
+
+  --sidebar-w: 248px;
+  --topbar-h: 60px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
